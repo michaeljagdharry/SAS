@@ -1,0 +1,292 @@
+                                                        QQPlots
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Hits
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                       87.125000    Sum Observations         2091.000000
+Std Deviation              43.749596    Variance                 1914.027174
+Skewness                    0.270033    Kurtosis                   -0.734726
+Uncorrected SS         226201.000000    Corrected SS            44022.625000
+Coeff Variation            50.214745    Std Error Mean              8.930349
+
+          Basic Statistical Measures           
+
+Location             Variability               
+--------  ---------  -------------  -----------
+Mean      87.125000  Std Deviation    43.749596
+Median    84.000000  Variance       1914.027174
+Mode      81.000000  Range           159.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       10.000000
+1%           10.000000
+5%           32.000000
+10%          37.000000
+25% Q1       49.500000
+50% Median   84.000000
+75% Q3      114.500000
+90%         158.000000
+95%         159.000000
+99%         169.000000
+100% Max    169.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+10.000000        12  130.000000         2
+32.000000        22  141.000000        14
+37.000000        16  158.000000        21
+39.000000         8  159.000000         6
+43.000000        20  169.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.756058    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  HmRun
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                        8.500000    Sum Observations          204.000000
+Std Deviation               7.199034    Variance                   51.826087
+Skewness                    0.519060    Kurtosis                   -1.249596
+Uncorrected SS           2926.000000    Corrected SS             1192.000000
+Coeff Variation            84.694515    Std Error Mean              1.469497
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      8.500000  Std Deviation   7.199034
+Median    6.500000  Variance       51.826087
+Mode      1.000000  Range          21.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       0.000000
+1%           0.000000
+5%           0.000000
+10%          1.000000
+25% Q1       2.500000
+50% Median   6.500000
+75% Q3      16.000000
+90%         20.000000
+95%         20.000000
+99%         21.000000
+100% Max    21.000000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+0.000000         4  17.000000         5
+0.000000         7  18.000000         2
+1.000000         1  20.000000        14
+1.000000        12  20.000000        21
+1.000000        16  21.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.784294    Pr > |t|    <.0001
+                                    Sign           M        11    Pr >= |M|   <.0001
+                                    Signed Rank    S     126.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Runs
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                       44.250000    Sum Observations         1062.000000
+Std Deviation              25.473345    Variance                  648.891304
+Skewness                    0.736303    Kurtosis                    0.051194
+Uncorrected SS          61918.000000    Corrected SS            14924.500000
+Coeff Variation            57.566881    Std Error Mean              5.199725
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      44.250000  Std Deviation   25.473345
+Median    35.000000  Variance       648.891304
+Mode      24.000000  Range          103.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        4.000000
+1%            4.000000
+5%           16.000000
+10%          20.000000
+25% Q1       24.000000
+50% Median   35.000000
+75% Q3       62.500000
+90%          74.000000
+95%          89.000000
+99%         107.000000
+100% Max    107.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 4.000000        12   66.000000         2
+16.000000        22   72.000000        23
+20.000000         8   74.000000         3
+23.000000        16   89.000000        21
+24.000000         4  107.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.510066    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Walks
+
+                                                        Moments
+
+N                                 24    Sum Weights                       24
+Mean                       37.375000    Sum Observations          897.000000
+Std Deviation              24.393179    Variance                  595.027174
+Skewness                    0.243776    Kurtosis                   -1.393486
+Uncorrected SS          47211.000000    Corrected SS            13685.625000
+Coeff Variation            65.266030    Std Error Mean              4.979237
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      37.375000  Std Deviation   24.393179
+Median    32.500000  Variance       595.027174
+Mode      65.000000  Range           75.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.000000
+1%           1.000000
+5%           7.000000
+10%          8.000000
+25% Q1      14.500000
+50% Median  32.500000
+75% Q3      63.500000
+90%         73.000000
+95%         74.000000
+99%         76.000000
+100% Max    76.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 1.000000        12  65.000000        10
+ 7.000000         4  65.000000        23
+ 8.000000        17  73.000000        21
+11.000000         8  74.000000        24
+14.000000         1  76.000000         2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   7.50617    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+                                                        QQPlots
+
+
+                          The DISCRIM Procedure
+
+      Total Sample Size          24    DF Total              23
+      Variables                   4    DF Within Classes     22
+      Classes                     2
+
+                        Prior Probabilities for Classification
+
+                               A           N
+
+     Prior                0.5000      0.5000
+     Frequency                12          12
+
+                      Class Level Information for Discriminant Analysis
+
+      A: 88.0833  6.3333  45.0000  36.0000
+      N: 86.1667  10.6667  43.5000  38.7500
+
+               Classification Summary for Calibration Data: Classification Results
+
+           9     3
+           1    11
+
+      Error Count Estimates for Classification Results
+      Total Error Rate: 0.1667
+
+                                              Hotelling T2 Test on Hitters
+
+      12
+
+      12
+
+88.083333
+6.3333333
+      45
+      36
+
+86.166667
+10.666667
+    43.5
+   38.75
+
+ 2347.3561 223.69697      1311 955.09091
+ 223.69697 58.969697       163 160.90909
+      1311       163 820.36364       601
+ 955.09091 160.90909       601 754.54545
+
+  1652.697 225.15152 813.81818 629.22727
+ 225.15152 39.151515 130.90909 104.27273
+ 813.81818 130.90909 535.18182 434.40909
+ 629.22727 104.27273 434.40909 485.47727
+
+ 2000.0265 224.42424 1062.4091 792.15909
+ 224.42424 49.060606 146.95455 132.59091
+ 1062.4091 146.95455 677.77273 517.70455
+ 792.15909 132.59091 517.70455 620.01136
+
+7.7374569

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_glm_manova_iris_simple",
+  "source_file": "Final Project - Iris - MANOVA.sas",
+  "source_blob_sha": "00df621a35a748a0b1dbe14f94dfaa105fe5812f",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC PRINT + PROC GLM with MANOVA H=species on the classic Iris measurements. Replaced the hardcoded SAS Studio INFILE path with an inline DATALINES block carrying a balanced 24-row sample (8/class) of the repo's iris.dat, so the bundle is self-contained and runnable via /v1/quick. PROC steps untouched."
+}

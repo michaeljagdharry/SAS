@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_univariate_discrim_iml_hitters",
+  "source_file": "john project.sas",
+  "source_blob_sha": "98866abfbea201442ab3de31bb9fccff8fc041b2",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC UNIVARIATE qqplot + PROC DISCRIM pool=test + PROC IML Hotelling T2 test comparing AL/NL hitters. Replaced the hardcoded SAS Studio INFILE path with an inline DATALINES block carrying a balanced 24-row sample (12 A / 12 N) of john_hitters.dat, so the bundle is self-contained and runnable via /v1/quick; adjusted the two IML row-index literals (X1=X[1:12,], X2=X[13:24,]) to match the resampled data's actual A/N boundary (was 1:175/176:322 against the full 322-row file). Also dropped the entirely-commented-out AL/NL split block that was inert in the source. All three PROC steps (UNIVARIATE, DISCRIM, IML) run and print cleanly, including the RESET PRINT-echoed intermediate matrices and the final T2 statistic."
+}

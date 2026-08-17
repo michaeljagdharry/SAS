@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T22:00:00Z",
+  "_captured_run_id": "r_923c886220b74d6d8c9c13381b24cc9f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLM data=iris",
+    "NOTE: PROC SGSCATTER data=iris",
+    "NOTE: PROC DISCRIM data=iris method=Normal pool=Test"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "The DISCRIM Procedure"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

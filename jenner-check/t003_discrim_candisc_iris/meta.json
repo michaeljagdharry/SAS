@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_discrim_candisc_iris",
+  "source_file": "Final Project - Iris - LDA.sas",
+  "source_blob_sha": "6df06f686f7ffb734d5cafdace494a5ac08e3919",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC DISCRIM (pool=test, parametric) + PROC DISCRIM (method=npar, k=5) + PROC CANDISC + PROC PRINT on the Iris train/test split. Replaced the two hardcoded SAS Studio INFILE paths with inline DATALINES blocks carrying 24-row (train, balanced 8/class) and 15-row (test) samples of iris_train.dat / iris_test.dat, so the bundle is self-contained and runnable via /v1/quick. Kept one NPAR k value (k=5) instead of all three (5,10,15) the author looped through, since the author's own comment notes they yield identical results; dropped nothing from the DISCRIM/CANDISC logic itself."
+}
