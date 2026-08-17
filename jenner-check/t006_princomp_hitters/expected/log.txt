@@ -1,0 +1,55 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA hitters
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote hitters (25 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=hitters
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=9.118435  Proportion=0.5699  Cumulative=0.5699
+NOTE:   Prin2: Eigenvalue=2.451409  Proportion=0.1532  Cumulative=0.7231
+NOTE:   Prin3: Eigenvalue=1.958931  Proportion=0.1224  Cumulative=0.8455
+NOTE:   Prin4: Eigenvalue=1.093674  Proportion=0.0684  Cumulative=0.9139
+NOTE:   Prin5: Eigenvalue=0.547536  Proportion=0.0342  Cumulative=0.9481
+NOTE:   Prin6: Eigenvalue=0.347948  Proportion=0.0217  Cumulative=0.9699
+NOTE:   Prin7: Eigenvalue=0.171518  Proportion=0.0107  Cumulative=0.9806
+NOTE:   Prin8: Eigenvalue=0.121246  Proportion=0.0076  Cumulative=0.9882
+NOTE:   Prin9: Eigenvalue=0.061253  Proportion=0.0038  Cumulative=0.9920
+NOTE:   Prin10: Eigenvalue=0.053114  Proportion=0.0033  Cumulative=0.9953
+NOTE:   Prin11: Eigenvalue=0.040880  Proportion=0.0026  Cumulative=0.9979
+NOTE:   Prin12: Eigenvalue=0.020927  Proportion=0.0013  Cumulative=0.9992
+NOTE:   Prin13: Eigenvalue=0.008129  Proportion=0.0005  Cumulative=0.9997
+NOTE:   Prin14: Eigenvalue=0.004277  Proportion=0.0003  Cumulative=1.0000
+NOTE:   Prin15: Eigenvalue=0.000603  Proportion=0.0000  Cumulative=1.0000
+NOTE:   Prin16: Eigenvalue=0.000122  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7      Prin8      Prin9      Prin10      Prin11      Prin12      Prin13      Prin14      Prin15      Prin16
+NOTE:   AtBat           0.267103   -0.331529   -0.091062   -0.017441    0.184447    0.270006    0.173196   -0.214170   -0.198489    0.018282   -0.007618    0.350238    0.675918   -0.072734   -0.049246   -0.017928
+NOTE:   Hits            0.265281   -0.341143   -0.052709    0.012451    0.197434    0.283577    0.149384   -0.234867   -0.160383    0.103456   -0.106460    0.202842   -0.696004    0.185548   -0.037277    0.065549
+NOTE:   HmRun           0.255780    0.022131   -0.229338    0.013608   -0.692477   -0.066589   -0.393997    0.112762   -0.178288    0.155462   -0.056441    0.399851   -0.024728    0.082049   -0.026554    0.048262
+NOTE:   Runs            0.247422   -0.349640   -0.094621   -0.248994    0.124743    0.039283   -0.406080    0.127405    0.238346    0.288358   -0.334412   -0.471512    0.135600    0.207424    0.083948   -0.069081
+NOTE:   RBI             0.295660   -0.095151   -0.192220    0.170335   -0.269079    0.187374    0.031984   -0.165962   -0.268690   -0.168228    0.434245   -0.593154   -0.032681   -0.230128    0.043985   -0.068066
+NOTE:   Walks           0.197325   -0.223627   -0.372657   -0.331534    0.140218   -0.544628   -0.003326    0.008395    0.107264   -0.530391    0.033409    0.108046   -0.092637   -0.165209   -0.039724    0.053282
+NOTE:   Years           0.236002    0.290321    0.245978    0.225895    0.248698   -0.294199   -0.307961   -0.273378   -0.492604   -0.102234   -0.388767   -0.106926    0.025782   -0.069074   -0.092449    0.028947
+NOTE:   CAtBat          0.306859    0.149028    0.169658    0.069627    0.164070    0.058408   -0.145538    0.104703    0.097912   -0.139784    0.198700    0.182168   -0.014548    0.066613    0.824394   -0.038140
+NOTE:   CHits           0.307916    0.132899    0.161826    0.084647    0.149455    0.106412   -0.178996    0.195300    0.197846   -0.154064    0.245918    0.128888   -0.044907    0.132263   -0.450448   -0.622857
+NOTE:   CHmRun          0.274944    0.280442   -0.060723   -0.071755   -0.288831    0.112856    0.455350   -0.126312    0.262491   -0.099152   -0.551872   -0.064685   -0.016002   -0.179989    0.111538   -0.291361
+NOTE:   CRuns           0.310821    0.143082    0.131803   -0.059010    0.133708    0.135831   -0.113157    0.153933    0.264291    0.246039    0.077776    0.068387   -0.086108   -0.653065   -0.192264    0.421012
+NOTE:   CRBI            0.306736    0.214425    0.063074    0.070467   -0.063002    0.070640    0.157381    0.021048    0.197153   -0.261183    0.045586   -0.115307    0.134868    0.560834   -0.209288    0.563768
+NOTE:   CWalks          0.277812    0.192645    0.010018   -0.286443    0.064174   -0.432251    0.386962    0.046031   -0.203253    0.556234    0.270946   -0.052217    0.019659    0.155110    0.012259   -0.096424
+NOTE:   PutOuts         0.090363   -0.187746   -0.274636    0.762609    0.115519   -0.254036    0.197566    0.370559    0.095741    0.140348   -0.122591   -0.004794    0.015786   -0.027132    0.020967    0.004870
+NOTE:   Assists         0.073733   -0.339753    0.539719   -0.143849   -0.186636   -0.006316    0.211550    0.559608   -0.319641   -0.210931   -0.135294   -0.058101   -0.016928   -0.069100   -0.006762    0.030084
+NOTE:   Errors          0.059537   -0.367233    0.494188    0.193589   -0.266790   -0.346548   -0.003999   -0.475269    0.375402    0.078309    0.115648    0.031066    0.019749   -0.023987   -0.001163   -0.019029
+NOTE: Number of Observations: 25
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.

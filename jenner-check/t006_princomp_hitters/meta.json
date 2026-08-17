@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_princomp_hitters",
+  "source_file": "PCA on Hitters.sas",
+  "source_blob_sha": "de7242d05a1b294abb5017a71918a431eddd0595",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC PRINCOMP over 16 batting/fielding statistics from the Hitters dataset (categorical league/division/newleague and the salary response excluded, exactly as the author's own comments specify). Replaced the hardcoded SAS Studio INFILE path with an inline DATALINES block carrying a 25-row sample of hitters.dat, so the bundle is self-contained and runnable via /v1/quick. PROC step is untouched."
+}

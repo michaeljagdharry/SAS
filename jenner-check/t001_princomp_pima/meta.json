@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_princomp_pima",
+  "source_file": "pima.sas",
+  "source_blob_sha": "6d3ed9c58ace271f74eba89e556c702868e7ccf1",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC PRINCOMP over the 8 clinical variables in the Pima diabetes dataset. Replaced the hardcoded SAS Studio INFILE path with an inline DATALINES block carrying the same 25-row sample of the repo's own pima_diabetes.dat, so this bundle is self-contained (no input/ dir) and runnable directly via /v1/quick; PROC step is untouched."
+}

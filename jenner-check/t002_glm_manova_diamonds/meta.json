@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_glm_manova_diamonds",
+  "source_file": "Diamonds_Assumptions.sas",
+  "source_blob_sha": "aecc1b597fda5fc3e9108c547c04ed2a24b983ff",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "PROC GLM with MANOVA H=cut across 7 diamond measurements, plus PROC UNIVARIATE qqplot pass. Replaced the hardcoded SAS Studio INFILE path with an inline DATALINES block carrying a stratified 26-row sample of diamonds2dat.dat covering all 5 cut classes, so the bundle is self-contained and runnable via /v1/quick. Dropped the trailing PROC DISCRIM step from this bundle only (cut=1 has just 2 rows repo-wide, too few for a stable within-class covariance estimate); DISCRIM is exercised in the iris and hitters bundles instead."
+}

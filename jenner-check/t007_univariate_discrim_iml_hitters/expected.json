@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T22:00:00Z",
+  "_captured_run_id": "r_08cd4ee1a7fa41c7bb81f2020d6c7333",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 24 rows from DATALINES.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC DISCRIM data=hitters method=Normal pool=Test",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "The UNIVARIATE Procedure",
+    "The DISCRIM Procedure",
+    "Hotelling T2 Test on Hitters"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

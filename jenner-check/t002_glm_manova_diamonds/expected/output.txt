@@ -1,0 +1,546 @@
+      The GLM Procedure      
+   Class Level Information   
+
+Class       Levels  Values   
+--------  --------  ---------
+cut              5  1 2 3 4 5
+
+Number of Observations Read        26
+Number of Observations Used        26
+
+                            The GLM Procedure                             
+                        Dependent Variable: carat                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         0.00105      0.00026      4.53    0.0086
+Error                  21         0.00122      0.00006                    
+Corrected Total        25         0.00227                                 
+
+R-Square  Coeff Var  Root MSE  carat Mean
+--------  ---------  --------  ----------
+0.462932    3.32608  0.007612    0.228846
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+cut              4    0.00105      0.00026      4.53    0.0086
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+cut              4      0.00105      0.00026      4.53    0.0086
+
+                     Dependent Variable: depth                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4        14.46179      3.61545      0.99    0.4368
+Error           21        77.03667      3.66841                    
+
+                     Dependent Variable: table                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4       155.48718     38.87179      5.70    0.0029
+Error           21       143.16667      6.81746                    
+
+                     Dependent Variable: price                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4     47745.15385  11936.28846      3.19    0.0339
+Error           21     78549.00000   3740.42857                    
+
+                       Dependent Variable: x                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4         0.02019      0.00505      1.23    0.3287
+Error           21         0.08627      0.00411                    
+
+                       Dependent Variable: y                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4         0.07885      0.01971      4.16    0.0124
+Error           21         0.09960      0.00474                    
+
+                       Dependent Variable: z                       
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+cut              4         0.04469      0.01117      3.51    0.0241
+Error           21         0.06687      0.00318                    
+
+MANOVA Test Criteria and F Approximations for the Hypothesis of No Overall cut Effect
+
+Statistic                  Value   F Value    Num DF    Den DF    Pr > F
+----------------------  --------  --------  --------  --------  --------
+Wilks' Lambda           0.023963      3.60        28        56    <.0001
+Pillai's Trace          2.184616      3.09        28        72    <.0001
+Hotelling-Lawley Trace  7.612962      3.67        28        54    <.0001
+Roy's Greatest Root     3.605042      9.27         7        18    <.0001
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  cut
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        3.307692    Sum Observations           86.000000
+Std Deviation               1.289007    Variance                    1.661538
+Skewness                   -0.143665    Kurtosis                   -1.095109
+Uncorrected SS            326.000000    Corrected SS               41.538462
+Coeff Variation            38.969972    Std Error Mean              0.252795
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.307692  Std Deviation  1.289007
+Median    3.000000  Variance       1.661538
+Mode      2.000000  Range          4.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 6.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         2.000000
+25% Q1      2.000000
+50% Median  3.000000
+75% Q3      4.000000
+90%         5.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  5.000000        22
+1.000000         2  5.000000        23
+2.000000         3  5.000000        24
+2.000000         4  5.000000        25
+2.000000         5  5.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.08448    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  carat
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        0.228846    Sum Observations            5.950000
+Std Deviation               0.009519    Variance                    0.000091
+Skewness                   -1.261857    Kurtosis                    2.401499
+Uncorrected SS              1.363900    Corrected SS                0.002265
+Coeff Variation             4.159655    Std Error Mean              0.001867
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.228846  Std Deviation  0.009519
+Median    0.230000  Variance       0.000091
+Mode      0.230000  Range          0.040000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.200000
+1%          0.200000
+5%          0.210000
+10%         0.220000
+25% Q1      0.230000
+50% Median  0.230000
+75% Q3      0.230000
+90%         0.240000
+95%         0.240000
+99%         0.240000
+100% Max    0.240000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.200000        17  0.240000        10
+0.210000        15  0.240000        18
+0.220000         1  0.240000        24
+0.220000        16  0.240000        25
+0.220000        19  0.240000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  122.5827    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  depth
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                       61.507692    Sum Observations         1599.200000
+Std Deviation               1.913097    Variance                    3.659938
+Skewness                   -0.345027    Kurtosis                    0.242865
+Uncorrected SS          98454.600000    Corrected SS               91.498462
+Coeff Variation             3.110337    Std Error Mean              0.375189
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      61.507692  Std Deviation  1.913097
+Median    61.750000  Variance       3.659938
+Mode      60.400000  Range          8.200000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      56.900000
+1%          56.900000
+5%          58.200000
+10%         59.300000
+25% Q1      60.300000
+50% Median  61.750000
+75% Q3      62.500000
+90%         64.100000
+95%         64.500000
+99%         65.100000
+100% Max    65.100000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+56.900000         3  62.800000        22
+58.200000         4  63.800000        12
+59.300000        20  64.100000         5
+59.400000        11  64.500000         7
+59.800000        15  65.100000         1
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  163.9378    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  table
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                       58.884615    Sum Observations         1531.000000
+Std Deviation               3.456321    Variance                   11.946154
+Skewness                    0.672117    Kurtosis                   -0.404420
+Uncorrected SS          90451.000000    Corrected SS              298.653846
+Coeff Variation             5.869650    Std Error Mean              0.677840
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      58.884615  Std Deviation   3.456321
+Median    58.000000  Variance       11.946154
+Mode      61.000000  Range          12.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      54.000000
+1%          54.000000
+5%          55.000000
+10%         55.000000
+25% Q1      56.000000
+50% Median  58.000000
+75% Q3      61.000000
+90%         65.000000
+95%         66.000000
+99%         66.000000
+100% Max    66.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+54.000000        23  62.000000        17
+55.000000         7  62.000000        20
+55.000000        12  65.000000         3
+55.000000        21  66.000000         2
+56.000000        22  66.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  86.87093    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                      388.615385    Sum Observations        10104.000000
+Std Deviation              71.075778    Variance                 5051.766154
+Skewness                    1.597357    Kurtosis                    1.842062
+Uncorrected SS        4052864.000000    Corrected SS           126294.153846
+Coeff Variation            18.289491    Std Error Mean             13.939107
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      388.615385  Std Deviation    71.075778
+Median    354.500000  Variance       5051.766154
+Mode      404.000000  Range           233.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      326.000000
+1%          326.000000
+5%          326.000000
+10%         327.000000
+25% Q1      338.000000
+50% Median  354.500000
+75% Q3      404.000000
+90%         559.000000
+95%         559.000000
+99%         559.000000
+100% Max    559.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+326.000000        15  425.000000         7
+326.000000        21  425.000000         8
+327.000000         3  559.000000        24
+336.000000         9  559.000000        25
+336.000000        10  559.000000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   27.8795    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  x
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        3.927692    Sum Observations          102.120000
+Std Deviation               0.065257    Variance                    0.004258
+Skewness                   -0.042202    Kurtosis                   -0.014206
+Uncorrected SS            401.202400    Corrected SS                0.106462
+Coeff Variation             1.661456    Std Error Mean              0.012798
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.927692  Std Deviation  0.065257
+Median    3.930000  Variance       0.004258
+Mode      3.930000  Range          0.270000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 4.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      3.790000
+1%          3.790000
+5%          3.830000
+10%         3.830000
+25% Q1      3.880000
+50% Median  3.930000
+75% Q3      3.970000
+90%         4.000000
+95%         4.050000
+99%         4.060000
+100% Max    4.060000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+3.790000        17  3.970000        25
+3.830000         5  4.000000        11
+3.830000         7  4.000000        26
+3.850000        12  4.050000         3
+3.870000         1  4.060000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  306.9006    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  y
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        3.935385    Sum Observations          102.320000
+Std Deviation               0.084486    Variance                    0.007138
+Skewness                   -0.291788    Kurtosis                   -0.246694
+Uncorrected SS            402.847000    Corrected SS                0.178446
+Coeff Variation             2.146824    Std Error Mean              0.016569
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      3.935385  Std Deviation  0.084486
+Median    3.945000  Variance       0.007138
+Mode      3.840000  Range          0.330000
+
+     NOTE: The mode displayed is the smallest of 5 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      3.750000
+1%          3.750000
+5%          3.780000
+10%         3.840000
+25% Q1      3.880000
+50% Median  3.945000
+75% Q3      3.990000
+90%         4.050000
+95%         4.070000
+99%         4.080000
+100% Max    4.080000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+3.750000        17  4.010000        14
+3.780000         1  4.040000        26
+3.840000        15  4.050000        11
+3.840000        16  4.070000         3
+3.850000         5  4.080000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  237.5146    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                      Variable:  z
+
+                                                        Moments
+
+N                                 26    Sum Weights                       26
+Mean                        2.416923    Sum Observations           62.840000
+Std Deviation               0.066799    Variance                    0.004462
+Skewness                   -0.743695    Kurtosis                   -0.592511
+Uncorrected SS            151.991000    Corrected SS                0.111554
+Coeff Variation             2.763818    Std Error Mean              0.013100
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.416923  Std Deviation  0.066799
+Median    2.435000  Variance       0.004462
+Mode      2.480000  Range          0.230000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      2.270000
+1%          2.270000
+5%          2.310000
+10%         2.310000
+25% Q1      2.370000
+50% Median  2.435000
+75% Q3      2.470000
+90%         2.480000
+95%         2.490000
+99%         2.500000
+100% Max    2.500000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+2.270000        17  2.480000         9
+2.310000         3  2.480000        12
+2.310000        15  2.480000        24
+2.310000        20  2.490000         1
+2.330000        16  2.500000        26
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  184.4919    Pr > |t|    <.0001
+                                    Sign           M        13    Pr >= |M|   <.0001
+                                    Signed Rank    S     175.5    Pr >= |S|   <.0001

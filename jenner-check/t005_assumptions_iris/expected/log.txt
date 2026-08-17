@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA iris
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote iris (24 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=iris
+
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC PRINT data=iris
+
+NOTE: PROC PRINT completed: 24 observations printed, 5 variables
+NOTE: PROC UNIVARIATE
+NOTE: PROC SGSCATTER data=iris
+
+NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg
+NOTE: PROC DISCRIM data=iris method=Normal pool=Test
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 8
+NOTE:   2: 8
+NOTE:   3: 8
+NOTE: Class Means:
+NOTE:   1: 4.9125, 3.3875, 1.4500, 0.2375
+NOTE:   2: 6.1500, 2.8875, 4.4000, 1.3875
+NOTE:   3: 6.4750, 2.9125, 5.7250, 2.0125
+NOTE: Resubstitution Error Rate: 0.0000
+NOTE: Confusion Matrix:
+NOTE:      8    0    0
+NOTE:      0    8    0
+NOTE:      0    0    8
+NOTE: PROC DISCRIM: 24 observations, 4 variables, method=Normal, pool=Test

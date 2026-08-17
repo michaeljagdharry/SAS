@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-17T22:00:00Z",
+  "_captured_run_id": "r_d62dacecff8a4fdd8bf85ebd1c5d0183",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 26 rows from DATALINES.",
+    "NOTE: PROC GLM data=diamonds",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "output_contains": [
+    "MANOVA Test Criteria and F Approximations for the Hypothesis of No Overall cut Effect",
+    "Wilks' Lambda"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

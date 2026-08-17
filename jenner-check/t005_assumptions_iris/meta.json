@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_assumptions_iris",
+  "source_file": "MANOVA Model Assumptions for Iris.sas",
+  "source_blob_sha": "33f6df62cdb701b4d0f05b19fd137141044740ef",
+  "source_commit": "c29467523c7a4ec31f20b934086a76be646ac489",
+  "notes": "Model-assumption checks (PROC GLM, PROC UNIVARIATE qqplot, PROC SGSCATTER matrix, PROC DISCRIM pool=test) on the Iris measurements. Replaced the hardcoded SAS Studio INFILE path with the same balanced 24-row iris.dat sample as t004, inlined via DATALINES so the bundle is self-contained and runnable via /v1/quick. Dropped the OUTPUT OUT=resids step and the four residual PROC SGPLOT histograms: OUTPUT OUT=... r=rSL rSW rPL rPW against a 4-variable MODEL only populated the first named residual (rSL) and left rSW/rPL/rPW missing -- filed as a Jenner regression test separately. UNIVARIATE and SGSCATTER now run against the raw SL/SW/PL/PW columns instead of the residuals, which is what the author's own qqplot/matrix variable lists already named."
+}

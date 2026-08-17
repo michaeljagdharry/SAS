@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA DIABETES
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote DIABETES (25 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=DIABETES
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=2.257403  Proportion=0.2822  Cumulative=0.2822
+NOTE:   Prin2: Eigenvalue=2.112840  Proportion=0.2641  Cumulative=0.5463
+NOTE:   Prin3: Eigenvalue=1.146468  Proportion=0.1433  Cumulative=0.6896
+NOTE:   Prin4: Eigenvalue=0.886470  Proportion=0.1108  Cumulative=0.8004
+NOTE:   Prin5: Eigenvalue=0.724471  Proportion=0.0906  Cumulative=0.8910
+NOTE:   Prin6: Eigenvalue=0.424831  Proportion=0.0531  Cumulative=0.9441
+NOTE:   Prin7: Eigenvalue=0.298219  Proportion=0.0373  Cumulative=0.9813
+NOTE:   Prin8: Eigenvalue=0.149297  Proportion=0.0187  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7      Prin8
+NOTE:   pregnancies     0.553171    0.118939    0.217385   -0.011305   -0.346968    0.432403   -0.257456   -0.508752
+NOTE:   Glucose        -0.042166    0.570020    0.237824    0.091893   -0.335108   -0.414917   -0.479947    0.305765
+NOTE:   BloodPressure    0.093454    0.319031   -0.305911   -0.844429   -0.015501   -0.196134    0.135571   -0.160485
+NOTE:   SkinThickness   -0.555650    0.005196   -0.196743   -0.211135    0.038650    0.542959   -0.557166    0.034750
+NOTE:   Insulin        -0.436853    0.394362   -0.192294    0.357903   -0.043039   -0.127813    0.203225   -0.655040
+NOTE:   BMI            -0.387005   -0.178614    0.391862   -0.214351   -0.671617    0.108345    0.390026    0.062403
+NOTE:   DiabetesPedigreeFunction   -0.165500    0.090785    0.756834   -0.223050    0.541129   -0.037067   -0.028903   -0.216307
+NOTE:   Age             0.082095    0.602873    0.023744    0.099988    0.140854    0.527399    0.424615    0.375441
+NOTE: Number of Observations: 25
+NOTE: Analysis based on Correlation Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_pattern.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.

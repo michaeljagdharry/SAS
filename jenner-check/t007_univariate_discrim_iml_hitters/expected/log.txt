@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA hitters
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote hitters (24 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to QQPlots.
+NOTE: PROC UNIVARIATE
+NOTE: PROC DISCRIM data=hitters method=Normal pool=Test
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   A: 12
+NOTE:   N: 12
+NOTE: Class Means:
+NOTE:   A: 88.0833, 6.3333, 45.0000, 36.0000
+NOTE:   N: 86.1667, 10.6667, 43.5000, 38.7500
+NOTE: Resubstitution Error Rate: 0.1667
+NOTE: Confusion Matrix:
+NOTE:      9    3
+NOTE:      1   11
+NOTE: PROC DISCRIM: 24 observations, 4 variables, method=Normal, pool=Test
+NOTE: Option TITLE changed to Hotelling T2 Test on Hitters.
+NOTE: PROC IML 
+
+NOTE: Module MAIN is undefined in IML; cannot be RUN.
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

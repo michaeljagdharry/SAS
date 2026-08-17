@@ -1,0 +1,88 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA iris
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote iris (24 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA test
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote test (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DISCRIM data=iris method=Normal pool=Test
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 8
+NOTE:   2: 8
+NOTE:   3: 8
+NOTE: Class Means:
+NOTE:   1: 4.8375, 3.3250, 1.4375, 0.2375
+NOTE:   2: 6.1250, 2.8250, 4.3125, 1.3625
+NOTE:   3: 6.5875, 2.8875, 5.8125, 2.0000
+NOTE: Resubstitution Error Rate: 0.0000
+NOTE: Cross-Validation Error Rate: 0.0000
+NOTE: Confusion Matrix:
+NOTE:      8    0    0
+NOTE:      0    8    0
+NOTE:      0    0    8
+NOTE: PROC DISCRIM: 24 observations, 4 variables, method=Normal, pool=Test
+NOTE: PROC DISCRIM data=iris method=Npar pool=Yes
+
+NOTE: Using Python sklearn version 1.9.0 for discriminant analysis
+NOTE: Class Frequencies:
+NOTE:   1: 8
+NOTE:   2: 8
+NOTE:   3: 8
+NOTE: Class Means:
+NOTE:   1: 4.8375, 3.3250, 1.4375, 0.2375
+NOTE:   2: 6.1250, 2.8250, 4.3125, 1.3625
+NOTE:   3: 6.5875, 2.8875, 5.8125, 2.0000
+NOTE: Cross-Validation Error Rate: 0.0417
+NOTE: PROC DISCRIM: 24 observations, 4 variables, method=Npar, pool=Yes
+NOTE: PROC CANDISC data=iris ncan=None prefix=Can
+
+NOTE: Using Python/scikit-learn for canonical discriminant analysis
+NOTE: Number of Observations: 24
+NOTE: Number of Classes: 3
+NOTE: Class Level Information:
+NOTE:   1: 8
+NOTE:   2: 8
+NOTE:   3: 8
+NOTE: Canonical Correlations:
+NOTE:   Can1: 0.993490
+NOTE:   Can2: 0.595268
+NOTE: Eigenvalues of Inv(E)*H:
+NOTE:                          Canonical  Approximate  Squared
+NOTE:               Eigenvalue Correlation  Std Error Correlation
+NOTE:   Can1       76.053752    0.993490            0.987022
+NOTE:   Can2        0.548812    0.595268            0.354344
+NOTE: Multivariate Statistics and F Approximations:
+NOTE:   Statistic                Value     F Value  Num DF  Den DF  Pr > F
+NOTE:   Wilks' Lambda         0.008379     44.66       8    36.0   0.0000
+NOTE:   Pillai's Trace        1.341366      9.16       8    36.0   0.0000
+NOTE:   Hotelling-Lawley     76.602564    332.23       8    34.7   0.0000
+NOTE:   Roy's Greatest Root  76.053752    342.24       4    18.0   0.0000
+NOTE: Test of H0: The canonical correlations in the current row and all that follow are zero
+NOTE:            Likelihood  Approximate
+NOTE:            Ratio       F Value    Num DF  Den DF  Pr > F
+NOTE:   1         0.008379      44.66       8    36.0    0.0000
+NOTE:   2         0.645656       3.66       3    20.0    0.0299
+NOTE: Pooled Within Canonical Structure:
+NOTE:   SepalLength:  -0.1301   0.1513
+NOTE:   SepalWidth:   0.0761  -0.4567
+NOTE:   PetalLength:  -0.4675   0.0673
+NOTE:   PetalWidth:  -0.4703  -0.0493
+NOTE: ODS plot written: candisc_scores.spec.json
+NOTE: PROC CANDISC: 24 observations, 0 variables
+NOTE: PROC PRINT data=iris_cand
+
+NOTE: PROC PRINT completed: 24 observations printed, 7 variables
